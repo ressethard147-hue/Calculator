@@ -1,7 +1,14 @@
 # Calculator
 
-A lightweight native Android calculator built with Java.
+A lightweight native Android calculator built with Java. It supports decimal arithmetic, operator precedence, parentheses, sign change, and clear.
 
-## Build
+## Build APK
 
-The APK is built automatically with GitHub Actions. Open the **Actions** tab, run the `Build Android APK` workflow, and download the `calculator-debug-apk` artifact.
+GitHub Actions builds a debug APK on every push to `main`, or manually from **Actions → Build Android APK → Run workflow**.
+
+The generated artifact is named `calculator-debug-apk` and contains `app-debug.apk`.
+
+## Requirements
+
+- Android 6.0 (API 23) or newer
+- Java 17 / Android Gradle Plugin 8.7.3
